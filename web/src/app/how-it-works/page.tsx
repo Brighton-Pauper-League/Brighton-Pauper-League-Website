@@ -7,7 +7,7 @@ import { Footer } from "@/components/Footer";
 export const metadata: Metadata = buildMetadata({
   title: "How It Works",
   description:
-    "How the Brighton Pauper League works - three seasons a year, fortnightly Swiss stages, match points, OMW% tiebreakers, and the end-of-season Top 8 bracket.",
+    "How the Brighton Pauper League works - three seasons a year, fortnightly Swiss stages, match points, OMW% tiebreakers, the end-of-season Top 8 bracket, and our Lega Pauper Italia benefits.",
   path: "/how-it-works",
 });
 
@@ -185,10 +185,85 @@ export default function HowItWorksPage() {
                 The Top 8 bracket
               </h3>
               <p className="font-(family-name:--font-bricolage-grotesque) text-base text-dark-brown/70 leading-relaxed">
-                The top 8 players each season compete in a single-elimination
-                bracket. The winner is declared the Brighton Pauper League
+                Each season concludes with a cut to the top 8 players, who
+                compete in a single-elimination bracket starting from the
+                quarterfinals. The winner is declared the Brighton Pauper League
                 Champion - and returns to defend their glorious status in
                 the next competitive season!
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Lega Pauper Italia */}
+      <section className="bg-off-white px-6 md:px-12 lg:px-20 py-16 md:py-24">
+        <div className="max-w-360 mx-auto flex flex-col lg:flex-row gap-10 lg:gap-16">
+          <div className="w-full lg:w-1/3 flex flex-col gap-4">
+            <h2 className="font-(family-name:--font-young-serif) text-3xl md:text-4xl lg:text-[56px] text-dark-brown leading-tight">
+              Lega Pauper Italia
+            </h2>
+            <p className="font-(family-name:--font-bricolage-grotesque) text-lg text-black/70">
+              The Brighton Pauper League is affiliated with{" "}
+              <a
+                href="https://www.legapauperitalia.it/home"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-primary-blue border-b-2 border-primary-blue hover:opacity-70 transition-opacity"
+              >
+                Lega Pauper Italia
+              </a>
+              , which brings our players several special benefits.
+            </p>
+          </div>
+
+          <div className="flex-1 flex flex-col gap-6">
+            <div className="bg-white rounded-2xl p-8">
+              <h3 className="font-(family-name:--font-young-serif) text-2xl text-dark-brown mb-2">
+                Paupergeddon byes
+              </h3>
+              <p className="font-(family-name:--font-bricolage-grotesque) text-base text-black/70 leading-relaxed">
+                The winner of each season&rsquo;s Top 8 is eligible for a bye in
+                the first round of the next Paupergeddon. If they cannot attend,
+                the bye passes down to the most successful league player who
+                does. For a bye to be granted, the league must average 16 or
+                more participants per stage across the season.
+              </p>
+            </div>
+            <div className="bg-white rounded-2xl p-8">
+              <h3 className="font-(family-name:--font-young-serif) text-2xl text-dark-brown mb-2">
+                LPI points
+              </h3>
+              <p className="font-(family-name:--font-bricolage-grotesque) text-base text-black/70 leading-relaxed">
+                LPI points are the official measure of player performance across
+                the LPI network. Points earned locally or at LPI-sanctioned
+                events count towards qualifying for international Pauper
+                tournaments such as Top Pauper Player (TPP), which requires a
+                threshold of 350 points.
+              </p>
+            </div>
+            <div className="bg-white rounded-2xl p-8">
+              <h3 className="font-(family-name:--font-young-serif) text-2xl text-dark-brown mb-2">
+                IPTs and Super IPTs
+              </h3>
+              <p className="font-(family-name:--font-bricolage-grotesque) text-base text-black/70 leading-relaxed">
+                Our affiliation lets us host larger LPI-sanctioned tournaments,
+                which are stepping stones towards Paupergeddon byes and LPI
+                points. An IPT is a Swiss-round, one-versus-one Pauper
+                tournament finishing with a Top 8 cut. If 100 or more players
+                attend, it becomes a Super IPT, and the winner earns a bye at
+                the upcoming Paupergeddon.
+              </p>
+            </div>
+            <div className="bg-white rounded-2xl p-8">
+              <h3 className="font-(family-name:--font-young-serif) text-2xl text-dark-brown mb-2">
+                PTEs
+              </h3>
+              <p className="font-(family-name:--font-bricolage-grotesque) text-base text-black/70 leading-relaxed">
+                A PTE is a unified team constructed Pauper event for teams of
+                three. Because it is unified, a team cannot play more than four
+                copies of the same card across all three decklists, excluding
+                basic lands.
               </p>
             </div>
           </div>

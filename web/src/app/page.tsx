@@ -207,6 +207,14 @@ export default async function Home() {
               <p className="font-(family-name:--font-bricolage-grotesque) text-lg text-black">
                 88 London Rd, Brighton and Hove, Brighton BN1 4JF
               </p>
+              <a
+                  href="https://share.google/sDdjqHHvCRtR9ObOn"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="self-start font-(family-name:--font-bricolage-grotesque) text-lg text-primary-blue border-b-2 border-primary-blue hover:opacity-70 transition-opacity"
+              >
+                Get directions
+              </a>
 
               {/* Dice Saloon Image */}
               <div className="relative h-60 rounded-xl overflow-hidden">
@@ -770,16 +778,10 @@ export default async function Home() {
                   Instagram
                 </Link>
                 <Link
-                    href="https://youtube.com/@brightonpauperleague"
+                    href="https://www.youtube.com/@TheBrightonPauperLeague"
                     className="px-6 py-3 bg-dark-card text-white font-(family-name:--font-inter) font-semibold text-sm rounded-lg hover:bg-[#5a3a40] transition-colors"
                 >
                   YouTube
-                </Link>
-                <Link
-                    href="https://twitter.com/brightonpauper"
-                    className="px-6 py-3 bg-dark-card text-white font-(family-name:--font-inter) font-semibold text-sm rounded-lg hover:bg-[#5a3a40] transition-colors"
-                >
-                  X / Twitter
                 </Link>
               </div>
             </div>

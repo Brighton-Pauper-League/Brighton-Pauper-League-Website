@@ -187,8 +187,8 @@ export function StandingsView({
           <p className="font-(family-name:--font-bricolage-grotesque) text-sm text-white/80 leading-relaxed">
             Players earn 3 points for a win and 1 for a draw. Ties are broken
             using official MTG order: Points → OMW% → GW% → OGW%. After all
-            stages, the top 8 advance to the finals to decide the season
-            winner.
+            stages, the top 8 advance to a quarterfinal single-elimination
+            bracket to decide the season winner.
           </p>
         </div>
       </aside>

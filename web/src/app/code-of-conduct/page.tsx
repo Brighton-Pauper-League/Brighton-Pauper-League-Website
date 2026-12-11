@@ -11,8 +11,8 @@ export const metadata: Metadata = buildMetadata({
   path: "/code-of-conduct",
 });
 
-const LAST_UPDATED = "21 July 2026";
-const LAST_UPDATED_BY = "Michael Whelan";
+const LAST_UPDATED = "11 December 2026";
+const LAST_UPDATED_BY = "Roman Waters";
 
 const linkClass =
   "text-primary-blue border-b-2 border-primary-blue hover:opacity-70 transition-opacity";
@@ -81,22 +81,33 @@ export default function CodeOfConductPage() {
               <p>
                 The Brighton Pauper League is an entity that oversees and manages
                 competitive weekly Magic: The Gathering play in Brighton. The
-                Brighton Pauper League are associated with and largely hosts its
-                events in partnership with{" "}
+                Brighton Pauper League largely hosts its events at{" "}
                 <ExternalLink href="https://dicesaloonsingles.co.uk/">
                   Dice Saloon Singles
                 </ExternalLink>{" "}
-                on London Road in Brighton, but are a separate entity with their
-                own management and autonomy.
+                on London Road in Brighton, but is not officially affiliated with
+                Dice Saloon and is a separate entity with its own management and
+                autonomy.
               </p>
               <p>
-                The Brighton Pauper League is (soon to be) an official member
-                league of{" "}
+                The Brighton Pauper League is an official member league of{" "}
                 <ExternalLink href="https://www.legapauperitalia.it/home">
                   Lega Pauper Italia
                 </ExternalLink>
-                , and its events and results are (soon to be) officially
-                recognised by the LPI.
+                , and its events and results are officially recognised by the
+                LPI.
+              </p>
+              <p>
+                To the best of our ability, the events and tournaments we operate
+                follow the{" "}
+                <ExternalLink href="https://wpn.wizards.com/en/rules-documents">
+                  Magic: The Gathering Tournament Rules
+                </ExternalLink>{" "}
+                as outlined by Wizards of the Coast, including their policies on
+                cheating and unsportsmanlike conduct. We understand that mistakes
+                happen, and as a team we will work to resolve conduct issues
+                fairly and provide outcomes proportionate to the behaviours and
+                context.
               </p>
               <p>
                 When playing as part of an event hosted/managed by the Brighton
@@ -232,6 +243,17 @@ export default function CodeOfConductPage() {
                 </ExternalLink>
                 .
               </p>
+              <p>
+                The management team is always here to answer queries or
+                questions. While they are not the only people involved in running
+                the league, they are the best people to raise issues with if you
+                have questions or queries that need resolving:
+              </p>
+              <ul className="list-disc pl-6 flex flex-col gap-2">
+                <li>Michael (Wheels) Whelan</li>
+                <li>Ted Newman</li>
+                <li>Roman Waters</li>
+              </ul>
               <p>
                 You can also{" "}
                 <Link href="/contact" className={linkClass}>
