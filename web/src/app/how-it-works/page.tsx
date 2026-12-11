@@ -140,7 +140,7 @@ export default function HowItWorksPage() {
               </h3>
               <p className="font-(family-name:--font-bricolage-grotesque) text-base text-white/80 leading-relaxed">
                 Stages run every other Tuesday, alternating with casual Pauper
-                nights so there is always something happening at the table.
+                nights so there are always some games going on.
               </p>
             </div>
             <div className="bg-white/5 border border-white/10 rounded-2xl p-8">
